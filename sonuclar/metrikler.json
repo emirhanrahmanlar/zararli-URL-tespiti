@@ -1,0 +1,381 @@
+{
+  "kazanan": "Random Forest",
+  "egitim_boyutu": 504806,
+  "test_boyutu": 126201,
+  "test_dagilimi": {
+    "benign": 85553,
+    "defacement": 19052,
+    "phishing": 16878,
+    "malware": 4718
+  },
+  "arama_boyutu": 59999,
+  "onem": {
+    "url_uzunluk": 0.028894594142213043,
+    "alan_uzunluk": 0.031271663412343054,
+    "yol_uzunluk": 0.04973257044646827,
+    "sorgu_uzunluk": 0.04687285911627811,
+    "alan_nokta": 0.013712182046958978,
+    "alt_alan_sayisi": 0.018871726134710082,
+    "alan_tire": 0.010342971442858064,
+    "yol_tire": 0.017729234775939236,
+    "alt_cizgi": 0.018669710967242365,
+    "yol_derinligi": 0.03516304601758218,
+    "parametre_sayisi": 0.06757754489446625,
+    "yuzde_sayisi": 0.005492689604488818,
+    "et_isareti": 0.00041517792636139035,
+    "rakam_sayisi": 0.0278159399011071,
+    "rakam_orani": 0.03618306373661778,
+    "alan_rakam_orani": 0.03646624835738179,
+    "ozel_karakter_orani": 0.032610041366089824,
+    "alan_entropi": 0.03950177167434907,
+    "url_entropi": 0.02729261706455628,
+    "en_uzun_kelime": 0.03963826768333658,
+    "alan_sesli_orani": 0.04619302187743487,
+    "ip_adresi": 0.01626105302514288,
+    "port_var": 0.000966825902327312,
+    "supheli_kelime": 0.07934524316271438,
+    "marka_taklidi": 0.031523309663005136,
+    "link_kisaltici": 0.0006673518645566554,
+    "riskli_tld": 0.003697223511274043,
+    "yaygin_tld": 0.11160307691399311,
+    "zararli_uzanti": 0.03377568983623867,
+    "php_var": 0.07203759803429319,
+    "html_var": 0.012187408981075579,
+    "yolda_alan_adi": 0.0074882765165958385
+  },
+  "modeller": {
+    "Lojistik Regresyon": {
+      "accuracy": 0.84973177708576,
+      "precision_macro": 0.8485701822903207,
+      "recall_macro": 0.7783058475640977,
+      "f1_macro": 0.8080256675724157,
+      "roc_auc_macro": 0.9418104109755945,
+      "f1_egitim": 0.791237813305138,
+      "cv_f1": 0.7798930161756115,
+      "en_iyi_parametreler": {
+        "logisticregression__C": 0.01,
+        "logisticregression__class_weight": null
+      },
+      "deneme_sayisi": 8,
+      "arama_sn": 6.821038722991943,
+      "egitim_sn": 3.5471339225769043,
+      "tahmin_sn": 0.01741790771484375,
+      "rapor": {
+        "benign": {
+          "precision": 0.8675450010843635,
+          "recall": 0.935151309714446,
+          "f1-score": 0.900080439661816,
+          "support": 85553.0
+        },
+        "defacement": {
+          "precision": 0.7823724548158316,
+          "recall": 0.717982364056267,
+          "f1-score": 0.7487957083424568,
+          "support": 19052.0
+        },
+        "malware": {
+          "precision": 0.9804055593529277,
+          "recall": 0.9120389995760916,
+          "f1-score": 0.9449873723509389,
+          "support": 4718.0
+        },
+        "phishing": {
+          "precision": 0.7639577139081599,
+          "recall": 0.5480507169095864,
+          "f1-score": 0.6382391499344511,
+          "support": 16878.0
+        },
+        "accuracy": 0.84973177708576,
+        "macro avg": {
+          "precision": 0.8485701822903207,
+          "recall": 0.7783058475640977,
+          "f1-score": 0.8080256675724157,
+          "support": 126201.0
+        },
+        "weighted avg": {
+          "precision": 0.8450524893724363,
+          "recall": 0.84973177708576,
+          "f1-score": 0.8439020965370578,
+          "support": 126201.0
+        }
+      },
+      "karisiklik": [
+        [
+          80005,
+          2984,
+          19,
+          2545
+        ],
+        [
+          5209,
+          13679,
+          0,
+          164
+        ],
+        [
+          245,
+          21,
+          4303,
+          149
+        ],
+        [
+          6761,
+          800,
+          67,
+          9250
+        ]
+      ]
+    },
+    "KNN": {
+      "accuracy": 0.8768551754740453,
+      "precision_macro": 0.846141444661123,
+      "recall_macro": 0.82451073279498,
+      "f1_macro": 0.832140292031424,
+      "roc_auc_macro": 0.9393672298588293,
+      "f1_egitim": 0.9810648142245291,
+      "cv_f1": 0.7974331519156829,
+      "en_iyi_parametreler": {
+        "kneighborsclassifier__n_neighbors": 11,
+        "kneighborsclassifier__p": 1,
+        "kneighborsclassifier__weights": "distance"
+      },
+      "deneme_sayisi": 16,
+      "arama_sn": 709.3822600841522,
+      "egitim_sn": 0.7353310585021973,
+      "tahmin_sn": 694.8127810955048,
+      "rapor": {
+        "benign": {
+          "precision": 0.8982128287378033,
+          "recall": 0.9393475389524623,
+          "f1-score": 0.9183197732882348,
+          "support": 85553.0
+        },
+        "defacement": {
+          "precision": 0.8243228424169317,
+          "recall": 0.7891035061935755,
+          "f1-score": 0.8063287744703674,
+          "support": 19052.0
+        },
+        "malware": {
+          "precision": 0.8438892116986249,
+          "recall": 0.9234845273420941,
+          "f1-score": 0.8818945450865298,
+          "support": 4718.0
+        },
+        "phishing": {
+          "precision": 0.8181408957911321,
+          "recall": 0.6461073586917881,
+          "f1-score": 0.722018075280564,
+          "support": 16878.0
+        },
+        "accuracy": 0.8768551754740453,
+        "macro avg": {
+          "precision": 0.846141444661123,
+          "recall": 0.82451073279498,
+          "f1-score": 0.832140292031424,
+          "support": 126201.0
+        },
+        "weighted avg": {
+          "precision": 0.8743183672925691,
+          "recall": 0.8768551754740453,
+          "f1-score": 0.8737980437052115,
+          "support": 126201.0
+        }
+      },
+      "karisiklik": [
+        [
+          80364,
+          2566,
+          715,
+          1908
+        ],
+        [
+          3632,
+          15034,
+          15,
+          371
+        ],
+        [
+          199,
+          17,
+          4357,
+          145
+        ],
+        [
+          5276,
+          621,
+          76,
+          10905
+        ]
+      ]
+    },
+    "Karar Ağacı": {
+      "accuracy": 0.8478617443601874,
+      "precision_macro": 0.8239024989833192,
+      "recall_macro": 0.7389663013405542,
+      "f1_macro": 0.7753714255132789,
+      "roc_auc_macro": 0.8931842476289444,
+      "f1_egitim": 0.8534509392713399,
+      "cv_f1": 0.7711547889090017,
+      "en_iyi_parametreler": {
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 15,
+        "min_samples_leaf": 20
+      },
+      "deneme_sayisi": 60,
+      "arama_sn": 41.67857766151428,
+      "egitim_sn": 4.661953449249268,
+      "tahmin_sn": 0.012437105178833008,
+      "rapor": {
+        "benign": {
+          "precision": 0.8833638634471274,
+          "recall": 0.93005505359251,
+          "f1-score": 0.9061083654087048,
+          "support": 85553.0
+        },
+        "defacement": {
+          "precision": 0.7828609315431792,
+          "recall": 0.7437014486668067,
+          "f1-score": 0.7627789292347447,
+          "support": 19052.0
+        },
+        "malware": {
+          "precision": 0.9425754060324826,
+          "recall": 0.688851208139042,
+          "f1-score": 0.795983345579231,
+          "support": 4718.0
+        },
+        "phishing": {
+          "precision": 0.6868097949104877,
+          "recall": 0.5932574949638583,
+          "f1-score": 0.6366150618304351,
+          "support": 16878.0
+        },
+        "accuracy": 0.8478617443601874,
+        "macro avg": {
+          "precision": 0.8239024989833192,
+          "recall": 0.7389663013405542,
+          "f1-score": 0.7753714255132789,
+          "support": 126201.0
+        },
+        "weighted avg": {
+          "precision": 0.8441180463024318,
+          "recall": 0.8478617443601874,
+          "f1-score": 0.8443117850382181,
+          "support": 126201.0
+        }
+      },
+      "karisiklik": [
+        [
+          79569,
+          2949,
+          66,
+          2969
+        ],
+        [
+          4468,
+          14169,
+          40,
+          375
+        ],
+        [
+          216,
+          30,
+          3250,
+          1222
+        ],
+        [
+          5822,
+          951,
+          92,
+          10013
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.8889232256479742,
+      "precision_macro": 0.8982618321686882,
+      "recall_macro": 0.8239845883422234,
+      "f1_macro": 0.8566483849232638,
+      "roc_auc_macro": 0.9663887961268762,
+      "f1_egitim": 0.9160011016954792,
+      "cv_f1": 0.8132727690017442,
+      "en_iyi_parametreler": {
+        "class_weight": null,
+        "max_depth": 25,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "deneme_sayisi": 36,
+      "arama_sn": 363.9442894458771,
+      "egitim_sn": 36.994956254959106,
+      "tahmin_sn": 1.0828807353973389,
+      "rapor": {
+        "benign": {
+          "precision": 0.8922120673972366,
+          "recall": 0.9630755204376235,
+          "f1-score": 0.9262904649215012,
+          "support": 85553.0
+        },
+        "defacement": {
+          "precision": 0.8945461479786423,
+          "recall": 0.7386626076002519,
+          "f1-score": 0.8091651333946642,
+          "support": 19052.0
+        },
+        "malware": {
+          "precision": 0.9737609329446064,
+          "recall": 0.9203052140737601,
+          "f1-score": 0.9462787403290835,
+          "support": 4718.0
+        },
+        "phishing": {
+          "precision": 0.8325281803542673,
+          "recall": 0.6738950112572579,
+          "f1-score": 0.7448592010478061,
+          "support": 16878.0
+        },
+        "accuracy": 0.8889232256479742,
+        "macro avg": {
+          "precision": 0.8982618321686882,
+          "recall": 0.8239845883422234,
+          "f1-score": 0.8566483849232638,
+          "support": 126201.0
+        },
+        "weighted avg": {
+          "precision": 0.8876310561958847,
+          "recall": 0.8889232256479742,
+          "f1-score": 0.885091393562823,
+          "support": 126201.0
+        }
+      },
+      "karisiklik": [
+        [
+          82394,
+          1326,
+          100,
+          1733
+        ],
+        [
+          4594,
+          14073,
+          0,
+          385
+        ],
+        [
+          200,
+          6,
+          4342,
+          170
+        ],
+        [
+          5160,
+          327,
+          17,
+          11374
+        ]
+      ]
+    }
+  }
+}

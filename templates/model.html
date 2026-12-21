@@ -1,0 +1,35 @@
+{% extends "temel.html" %}
+{% macro yz(v, n=1) %}%{{ ("%." ~ n ~ "f") | format(v * 100) | replace(".", ",") }}{% endmacro %}
+{% macro on(v) %}{{ "%.3f" | format(v) | replace(".", ",") }}{% endmacro %}
+{% macro bin(n) %}{{ "{:,}".format(n) | replace(",", ".") }}{% endmacro %}
+{% block baslik %}Model nasıl çalışıyor?{% endblock %}
+{% block icerik %}
+<main class="sar">
+  <h1>Model nasıl çalışıyor?</h1>
+  <p>Link 32 sayıya çevrilir: uzunluk, rakam oranı, alt alan adı sayısı, marka taklidi gibi. Model {{ bin(m.egitim_boyutu) }} etiketli linkten bu sayılarla sınıf arasındaki ilişkiyi öğrendi.</p>
+
+  <section class="blok">
+    <h2>Dört modelin karşılaştırması</h2>
+    <p>Skorlar, modelin hiç görmediği alan adlarından oluşan {{ bin(m.test_boyutu) }} linkte ölçüldü.</p>
+    <div class="kaydir"><table>
+      <thead><tr><th>Model</th><th class="sag">Accuracy</th><th class="sag">Makro precision</th><th class="sag">Makro recall</th><th class="sag">Makro F1</th><th class="sag">ROC AUC</th></tr></thead>
+      <tbody>{% for ad, s in m.modeller.items() %}
+        <tr{% if ad == m.kazanan %} class="secili"{% endif %}><td>{{ ad }}{% if ad == m.kazanan %} (kullanılan){% endif %}</td>
+        <td class="sag">{{ yz(s.accuracy) }}</td><td class="sag">{{ on(s.precision_macro) }}</td><td class="sag">{{ on(s.recall_macro) }}</td><td class="sag">{{ on(s.f1_macro) }}</td><td class="sag">{{ on(s.roc_auc_macro) }}</td></tr>{% endfor %}
+      </tbody></table></div>
+  </section>
+
+  <section class="blok">
+    <h2>Modelin en çok baktığı özellikler</h2>
+    <div class="onem">{% for ad, v in onem %}
+      <span>{{ ad }}</span><div class="iz"><i style="width:{{ (v / onem[0][1] * 100) | round(1) }}%"></i></div><b>{{ yz(v) }}</b>{% endfor %}
+    </div>
+  </section>
+
+  <section class="blok">
+    <h2>Nerede yanılıyor?</h2>
+    <p>Her satır gerçek sınıfı, her sütun modelin tahminini gösterir. Phishing linklerinin {{ yz(m.modeller[m.kazanan].rapor.phishing.recall, 0) }} kadarı yakalanıyor. Kaçırılanların neredeyse tamamı güvenli sanılıyor.</p>
+    <figure style="max-width:40rem"><img src="/grafik/karisiklik_matrisi.png" alt="Karışıklık matrisi" loading="lazy"></figure>
+  </section>
+</main>
+{% endblock %}

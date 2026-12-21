@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block baslik %}Bu link güvenli mi?{% endblock %}</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{{ url_for('static', filename='stil.css') }}">
+</head>
+<body>
+<header class="sar ust">
+  <a class="ad" href="/">Zararlı link tespiti</a>
+  <nav>{% if request.path == '/' %}<a href="/model">Model nasıl çalışıyor?</a>{% else %}<a href="/">Link kontrol et</a>{% endif %}</nav>
+</header>
+{% block icerik %}{% endblock %}
+</body>
+</html>

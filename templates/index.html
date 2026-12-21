@@ -1,0 +1,43 @@
+{% extends "temel.html" %}
+{% block icerik %}
+<main>
+  <div class="sar">
+    <h1>Bu link güvenli mi?</h1>
+    <p>Linki yapıştır. Model sayfayı açmadan, yalnızca adresin yazılışına bakarak karar verir.</p>
+    <form id="form" class="cubuk" novalidate>
+      <input id="url" name="url" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false"
+             maxlength="2048" aria-label="Kontrol edilecek link" aria-describedby="hata" placeholder="site.com/sayfa" autofocus>
+      <button id="gonder">Kontrol et</button>
+    </form>
+    <p id="hata" class="hata" role="alert"></p>
+    <div class="ornekler"><span class="not">Örnek dene:</span>
+      <button type="button" data-url="https://en.wikipedia.org/wiki/Machine_learning">Ansiklopedi sayfası</button>
+      <button type="button" data-url="http://paypal.com.account-verify-login.example.tk/webscr/signin.php?id=8f3a91c2">Sahte ödeme sayfası</button>
+      <button type="button" data-url="http://192.0.2.44:48211/bins/arm7">Zararlı dosya</button>
+      <button type="button" data-url="http://www.example.it/index.php?option=com_content&view=article&id=54&Itemid=33">Ele geçirilmiş site</button>
+    </div>
+  </div>
+  <section id="sonuc" class="sonuc" aria-live="polite" hidden>
+    <div class="sar">
+      <h2 id="karar"></h2>
+      <p id="aciklama"></p>
+      <div id="link" class="link"></div>
+      <p id="sahip" class="sahip"></p>
+    </div>
+  </section>
+  <div id="detay" class="sar detay" hidden>
+    <section>
+      <h2>Olasılıklar</h2>
+      <dl id="olas" class="olas"></dl>
+    </section>
+    <section>
+      <h2>Karara en çok etki edenler</h2>
+      <table><thead><tr><th>Özellik</th><th>Bu linkte</th><th>Güvenli linklerde tipik</th><th class="sag">Riske etkisi</th></tr></thead>
+      <tbody id="neden"></tbody></table>
+      <p class="not" style="margin-top:1rem">Etki, o özellik tipik değerinde olsaydı riskin kaç puan değişeceğini gösterir.</p>
+    </section>
+  </div>
+  <footer class="sar alt"><p class="not">Bu bir ders projesidir ve yanılabilir. "Güvenli" sonucu garanti değildir; şüphelendiğin linke şifreni ya da kart bilgini yazma.</p></footer>
+</main>
+<script src="{{ url_for('static', filename='uygulama.js') }}"></script>
+{% endblock %}

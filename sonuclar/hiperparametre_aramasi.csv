@@ -1,0 +1,121 @@
+model,params,mean_train_score,mean_test_score,std_test_score
+Lojistik Regresyon,"{'logisticregression__C': 0.01, 'logisticregression__class_weight': None}",0.7889772092536579,0.7798930161756115,0.01604844816097226
+Lojistik Regresyon,"{'logisticregression__C': 0.01, 'logisticregression__class_weight': 'balanced'}",0.7271511255187205,0.7183691771272936,0.00448246525143571
+Lojistik Regresyon,"{'logisticregression__C': 0.1, 'logisticregression__class_weight': None}",0.7905720029951621,0.7792508827841086,0.016603836374956913
+Lojistik Regresyon,"{'logisticregression__C': 0.1, 'logisticregression__class_weight': 'balanced'}",0.7246695117798145,0.7096924853418138,0.0025560054816768816
+Lojistik Regresyon,"{'logisticregression__C': 1, 'logisticregression__class_weight': None}",0.7912017855374622,0.7787664448005858,0.01643614635058456
+Lojistik Regresyon,"{'logisticregression__C': 1, 'logisticregression__class_weight': 'balanced'}",0.7238060185042182,0.7070100409467791,0.003473297053277386
+Lojistik Regresyon,"{'logisticregression__C': 10, 'logisticregression__class_weight': None}",0.7912892388968596,0.7788721064634414,0.01627007414753325
+Lojistik Regresyon,"{'logisticregression__C': 10, 'logisticregression__class_weight': 'balanced'}",0.7237018108744696,0.7072751167671676,0.0033176008553675615
+KNN,"{'kneighborsclassifier__n_neighbors': 3, 'kneighborsclassifier__p': 1, 'kneighborsclassifier__weights': 'uniform'}",0.9174733519196517,0.7869886025719032,0.008097678995720642
+KNN,"{'kneighborsclassifier__n_neighbors': 3, 'kneighborsclassifier__p': 1, 'kneighborsclassifier__weights': 'distance'}",0.989073769734402,0.7828784682726901,0.008057750212713715
+KNN,"{'kneighborsclassifier__n_neighbors': 3, 'kneighborsclassifier__p': 2, 'kneighborsclassifier__weights': 'uniform'}",0.913160449912978,0.7766434817301979,0.008675090113968793
+KNN,"{'kneighborsclassifier__n_neighbors': 3, 'kneighborsclassifier__p': 2, 'kneighborsclassifier__weights': 'distance'}",0.9890802682209209,0.7699737966466822,0.007352714851131253
+KNN,"{'kneighborsclassifier__n_neighbors': 5, 'kneighborsclassifier__p': 1, 'kneighborsclassifier__weights': 'uniform'}",0.8961193307558974,0.7945740015892454,0.007637168713062409
+KNN,"{'kneighborsclassifier__n_neighbors': 5, 'kneighborsclassifier__p': 1, 'kneighborsclassifier__weights': 'distance'}",0.9892530545482906,0.7926657567984114,0.006600667833883561
+KNN,"{'kneighborsclassifier__n_neighbors': 5, 'kneighborsclassifier__p': 2, 'kneighborsclassifier__weights': 'uniform'}",0.8910161978465335,0.7828399599827979,0.007536657251042019
+KNN,"{'kneighborsclassifier__n_neighbors': 5, 'kneighborsclassifier__p': 2, 'kneighborsclassifier__weights': 'distance'}",0.9892594255232252,0.779727036667487,0.007033734600151716
+KNN,"{'kneighborsclassifier__n_neighbors': 11, 'kneighborsclassifier__p': 1, 'kneighborsclassifier__weights': 'uniform'}",0.8674811044238829,0.7966075379591393,0.01185016359222087
+KNN,"{'kneighborsclassifier__n_neighbors': 11, 'kneighborsclassifier__p': 1, 'kneighborsclassifier__weights': 'distance'}",0.9893451341877336,0.7974331519156829,0.012137646295586306
+KNN,"{'kneighborsclassifier__n_neighbors': 11, 'kneighborsclassifier__p': 2, 'kneighborsclassifier__weights': 'uniform'}",0.8627517862751102,0.7900818564006862,0.011206552257331167
+KNN,"{'kneighborsclassifier__n_neighbors': 11, 'kneighborsclassifier__p': 2, 'kneighborsclassifier__weights': 'distance'}",0.989351944310385,0.7902949959596546,0.010368316947449916
+KNN,"{'kneighborsclassifier__n_neighbors': 21, 'kneighborsclassifier__p': 1, 'kneighborsclassifier__weights': 'uniform'}",0.8457684339423808,0.7904271176197132,0.012096953986709064
+KNN,"{'kneighborsclassifier__n_neighbors': 21, 'kneighborsclassifier__p': 1, 'kneighborsclassifier__weights': 'distance'}",0.9893451341877336,0.7942811982420634,0.011607769699229829
+KNN,"{'kneighborsclassifier__n_neighbors': 21, 'kneighborsclassifier__p': 2, 'kneighborsclassifier__weights': 'uniform'}",0.8450141629143618,0.791382324888283,0.013957924932170572
+KNN,"{'kneighborsclassifier__n_neighbors': 21, 'kneighborsclassifier__p': 2, 'kneighborsclassifier__weights': 'distance'}",0.9893519170657851,0.7921142594426375,0.013451442257496773
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 1}",0.7350030722596905,0.7243418628845376,0.01559354232452333
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 5}",0.7340546847898414,0.723591792574303,0.01604564861961605
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 20}",0.7313837217507602,0.7223984013228918,0.015673644188264307
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 1}",0.8191653876368651,0.7687001512629621,0.01647535053399163
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 5}",0.8135537419530096,0.7670591349976782,0.019368071531127337
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 20}",0.8017952082358798,0.7666161782549045,0.012252438458331698
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 15, 'min_samples_leaf': 1}",0.8841348779304927,0.7706628641231704,0.011584311578829411
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 15, 'min_samples_leaf': 5}",0.86214361995285,0.7654703049594125,0.018400334214855905
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 15, 'min_samples_leaf': 20}",0.8326597602720626,0.7663307188106409,0.011483156798961808
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 20, 'min_samples_leaf': 1}",0.9311147423803202,0.7471711678580011,0.013909004419016472
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 20, 'min_samples_leaf': 5}",0.8877547077574451,0.7588919157745674,0.01961990466217166
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': 20, 'min_samples_leaf': 20}",0.8402032334337511,0.765538366364178,0.013364254680934995
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 1}",0.9893451341877336,0.7056391828742736,0.02036206085035051
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 5}",0.9034049716641644,0.7426335401396766,0.02510615034083372
+Karar Ağacı,"{'class_weight': None, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 20}",0.841800342057923,0.7644807749916641,0.013434686527685652
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 1}",0.7328229182386089,0.721975419349631,0.016075952044127508
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 5}",0.7320664881355786,0.7218438209274778,0.016386267797570183
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 20}",0.7308428748810315,0.7218048337125998,0.016374285441158376
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 1}",0.8241453719926941,0.7668232605145855,0.015414575190771645
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 5}",0.8178256380401921,0.7664244122341031,0.015036102324988136
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 20}",0.8069292911393231,0.7665161903754297,0.014766831468901422
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 15, 'min_samples_leaf': 1}",0.8849671603290034,0.765945647637524,0.013093096190166244
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 15, 'min_samples_leaf': 5}",0.8643471152964762,0.7672300770837982,0.016507723991364482
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 15, 'min_samples_leaf': 20}",0.8358887126880606,0.7711547889090017,0.0159386296139857
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 20, 'min_samples_leaf': 1}",0.9383834937294161,0.7431928338618183,0.006510237750373292
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 20, 'min_samples_leaf': 5}",0.8957703406209369,0.7572560805950116,0.01611037115598923
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': 20, 'min_samples_leaf': 20}",0.8471919725886198,0.7679583487979023,0.017388458782745975
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 1}",0.9893451341877336,0.7246116547353033,0.00875264751846509
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 5}",0.9120469850495617,0.7474548708751895,0.01097732895099779
+Karar Ağacı,"{'class_weight': None, 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 20}",0.8490989788273889,0.7675214568539879,0.017579676294442657
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 1}",0.7136459922410369,0.7031365923494302,0.012972414803072275
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 5}",0.7126336971027709,0.7026214308145456,0.012733716205545049
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 20}",0.7095509997362233,0.6997230701568812,0.013684173591476343
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 1}",0.7563204122466103,0.707147629902134,0.01157431121228622
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 5}",0.7518041935215116,0.7047838837979267,0.010722654005232854
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 10, 'min_samples_leaf': 20}",0.7369661045405077,0.6936432311051025,0.00828447421432124
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 15, 'min_samples_leaf': 1}",0.8232903608796182,0.7167398514647697,0.014068065113218241
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 15, 'min_samples_leaf': 5}",0.8013954410826308,0.7031443626055508,0.015130731955019353
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 15, 'min_samples_leaf': 20}",0.766214697739387,0.6842688746042574,0.021786632120343274
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 20, 'min_samples_leaf': 1}",0.8857381188492308,0.7215040865853973,0.011079395981492568
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 20, 'min_samples_leaf': 5}",0.8328821129835399,0.6863368472016167,0.01124152133451159
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 20, 'min_samples_leaf': 20}",0.7720672157021706,0.6577172074101078,0.005663431169436189
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 1}",0.9780251770828335,0.7124435832729393,0.015304003209753756
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 5}",0.8578512189925501,0.6693556334271401,0.0056899444991963255
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 20}",0.7737462710529467,0.6483474577505816,0.006219845097496075
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 1}",0.704586174219115,0.6935247462097003,0.010253119289718032
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 5}",0.7037159505322309,0.6919583727063365,0.008839670562937106
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 20}",0.7001345190957173,0.6893512107784708,0.008179596783636445
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 1}",0.754258015034693,0.7019100522497702,0.015254536696046988
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 5}",0.7496881219529931,0.6985780364577988,0.019423783259539317
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 10, 'min_samples_leaf': 20}",0.7400518652884186,0.6941769803874008,0.017767048305145024
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 15, 'min_samples_leaf': 1}",0.8244292794627471,0.7115257633322124,0.0218256036282204
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 15, 'min_samples_leaf': 5}",0.8028261822447599,0.6936895202078958,0.02180002520771063
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 15, 'min_samples_leaf': 20}",0.7670419355084048,0.6793872777729802,0.009113394117951831
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 20, 'min_samples_leaf': 1}",0.8938245398808625,0.7012138754447813,0.01683530124747602
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 20, 'min_samples_leaf': 5}",0.8409001573338862,0.662557905173206,0.010699660918551606
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 20, 'min_samples_leaf': 20}",0.7725107274994593,0.6544993205884064,0.013641676813636146
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 1}",0.9780251770828335,0.7166813777498655,0.010216373250653615
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 5}",0.8666253529765777,0.6582597933330765,0.007494024291852002
+Karar Ağacı,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 20}",0.7729042582176652,0.6456395446500319,0.010334165474236464
+Random Forest,"{'class_weight': None, 'max_depth': 15, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.8795837003825513,0.8086619861806148,0.01664015118948277
+Random Forest,"{'class_weight': None, 'max_depth': 15, 'max_features': 'sqrt', 'min_samples_leaf': 3}",0.8651115037206035,0.805207939106055,0.017158269118317342
+Random Forest,"{'class_weight': None, 'max_depth': 15, 'max_features': 'sqrt', 'min_samples_leaf': 10}",0.8422853480049044,0.8014314558801479,0.01562193563335131
+Random Forest,"{'class_weight': None, 'max_depth': 15, 'max_features': 0.4, 'min_samples_leaf': 1}",0.8938609604434914,0.8045970439572395,0.019229786089357197
+Random Forest,"{'class_weight': None, 'max_depth': 15, 'max_features': 0.4, 'min_samples_leaf': 3}",0.8784840447728554,0.8033569259993856,0.018208415958936918
+Random Forest,"{'class_weight': None, 'max_depth': 15, 'max_features': 0.4, 'min_samples_leaf': 10}",0.8535077812689874,0.801209861286214,0.01635890010462009
+Random Forest,"{'class_weight': None, 'max_depth': 25, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.9623386094223146,0.8127583710437863,0.015674535147103746
+Random Forest,"{'class_weight': None, 'max_depth': 25, 'max_features': 'sqrt', 'min_samples_leaf': 3}",0.9130724949962796,0.8132727690017442,0.01591074204289766
+Random Forest,"{'class_weight': None, 'max_depth': 25, 'max_features': 'sqrt', 'min_samples_leaf': 10}",0.8643286099097164,0.8063376913489693,0.014483665421891573
+Random Forest,"{'class_weight': None, 'max_depth': 25, 'max_features': 0.4, 'min_samples_leaf': 1}",0.9673577788261687,0.8092076555619019,0.019358510779925925
+Random Forest,"{'class_weight': None, 'max_depth': 25, 'max_features': 0.4, 'min_samples_leaf': 3}",0.929004706046889,0.808953494462779,0.019081217823385267
+Random Forest,"{'class_weight': None, 'max_depth': 25, 'max_features': 0.4, 'min_samples_leaf': 10}",0.8742843890182813,0.8032985698608673,0.019345026698439644
+Random Forest,"{'class_weight': None, 'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.9893746124932917,0.8105072765483986,0.014716368485133132
+Random Forest,"{'class_weight': None, 'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 3}",0.9214256493149593,0.8113844534522595,0.016342104221777638
+Random Forest,"{'class_weight': None, 'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 10}",0.8645381295293793,0.8049303399121289,0.016438502579274778
+Random Forest,"{'class_weight': None, 'max_depth': None, 'max_features': 0.4, 'min_samples_leaf': 1}",0.9893715127284638,0.8087351082252003,0.018341271144232254
+Random Forest,"{'class_weight': None, 'max_depth': None, 'max_features': 0.4, 'min_samples_leaf': 3}",0.9391364548157738,0.8095202724831143,0.017951446930701682
+Random Forest,"{'class_weight': None, 'max_depth': None, 'max_features': 0.4, 'min_samples_leaf': 10}",0.8753767321096131,0.8027642854479958,0.019791227157743268
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 15, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.8783555140251161,0.7899854932402253,0.014805784489846834
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 15, 'max_features': 'sqrt', 'min_samples_leaf': 3}",0.8625699583410419,0.7857120190540873,0.017515629023130235
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 15, 'max_features': 'sqrt', 'min_samples_leaf': 10}",0.8420179799357351,0.775772339734711,0.017331317088762656
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 15, 'max_features': 0.4, 'min_samples_leaf': 1}",0.8753629624501288,0.7857670622144278,0.01649349570262653
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 15, 'max_features': 0.4, 'min_samples_leaf': 3}",0.864752561206323,0.7836987108197496,0.017023127845079568
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 15, 'max_features': 0.4, 'min_samples_leaf': 10}",0.8473303611420748,0.7749706323316204,0.019799178077687683
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 25, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.9751218565472857,0.8062289766940084,0.01564943350152672
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 25, 'max_features': 'sqrt', 'min_samples_leaf': 3}",0.9338003794858184,0.8021560718188692,0.017728564860387097
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 25, 'max_features': 'sqrt', 'min_samples_leaf': 10}",0.8758227557167161,0.7854319040811415,0.02063359335832824
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 25, 'max_features': 0.4, 'min_samples_leaf': 1}",0.9727760342380657,0.8041753494999712,0.015861393798219187
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 25, 'max_features': 0.4, 'min_samples_leaf': 3}",0.9448358092204182,0.800679301542171,0.01742689128207007
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': 25, 'max_features': 0.4, 'min_samples_leaf': 10}",0.8916752257448096,0.7866706348020284,0.02141338729367786
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1}",0.9834597783777103,0.8061957974601229,0.015567077744329407
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 3}",0.9415271232074929,0.8027315534111317,0.01698957834591208
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 10}",0.876825060999075,0.7843477106720673,0.021449415918538776
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': None, 'max_features': 0.4, 'min_samples_leaf': 1}",0.9834248687270023,0.8046573514913966,0.015699878149798955
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': None, 'max_features': 0.4, 'min_samples_leaf': 3}",0.9536648826746955,0.8041282645364302,0.016096530621932188
+Random Forest,"{'class_weight': 'balanced_subsample', 'max_depth': None, 'max_features': 0.4, 'min_samples_leaf': 10}",0.8944343794457302,0.786529306662374,0.02139647236426167

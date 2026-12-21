@@ -1,0 +1,70 @@
+/* Atkinson Hyperlegible: l / I / 1 ve O / 0 harflerini belirgin ayırır.
+   Sahte linkler tam da bu benzerlikleri kullandığı için seçildi. */
+@font-face{font-family:Next;src:url(fonts/next-latin.woff2) format("woff2");font-weight:200 800}
+@font-face{font-family:Next;src:url(fonts/next-latin-ext.woff2) format("woff2");font-weight:200 800;
+  unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Mono;src:url(fonts/mono-latin.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Mono;src:url(fonts/mono-latin-bold.woff2) format("woff2");font-weight:700}
+:root{
+  --murekkep:#182542; --soluk:#55617c; --zemin:#fff; --alan:#e8eef8; --cizgi:#c3cde0;
+  --benign:#0b6b47; --phishing:#b4173f; --malware:#5b2a9d; --defacement:#8f4a00; --sonuc:var(--murekkep);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--murekkep);font:400 1.125rem/1.55 Next,system-ui,sans-serif}
+.sar{width:min(68rem,100% - 2.5rem);margin-inline:auto}
+.ust{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;padding-block:1.25rem}
+.ust a{color:inherit;text-underline-offset:.25em}
+.ust .ad{font-weight:700;text-decoration:none}
+h1{font-size:clamp(2.4rem,6.5vw,4.5rem);line-height:1.02;letter-spacing:-.03em;font-weight:750;margin:2.5rem 0 .75rem}
+h2{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em;margin:0 0 1rem}
+p{max-width:40rem;margin:0 0 1rem}
+.not{color:var(--soluk);font-size:1rem}
+:focus-visible{outline:3px solid #2f6bff;outline-offset:3px}
+
+/* adres çubuğu */
+.cubuk{display:flex;background:var(--alan);border-radius:999px;padding:.5rem;margin:2rem 0 1rem}
+.cubuk:focus-within{box-shadow:0 0 0 3px #2f6bff}
+.cubuk input{flex:1;min-width:0;border:0;background:none;color:inherit;font:400 1.2rem Mono,monospace;padding:.8rem 1.25rem;outline:0}
+.cubuk input::placeholder{color:#66718b}
+.cubuk button{border:0;border-radius:999px;background:var(--murekkep);color:#fff;font:700 1.1rem Next,sans-serif;padding:.8rem 1.75rem;cursor:pointer}
+.cubuk button:hover{background:#2a3d6b}
+.cubuk button:disabled{opacity:.6;cursor:wait}
+.ornekler{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;align-items:baseline;margin-bottom:3rem}
+.ornekler button{border:0;background:none;color:inherit;font:inherit;font-size:1rem;padding:.4rem 0;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+.hata{color:var(--phishing);font-weight:650}
+.hata:empty{display:none}
+
+/* sonuç */
+.sonuc{background:var(--sonuc);color:#fff;padding-block:3rem 3.5rem}
+.sonuc[hidden],.detay[hidden]{display:none}
+.benign{--sonuc:var(--benign)}.phishing{--sonuc:var(--phishing)}.malware{--sonuc:var(--malware)}.defacement{--sonuc:var(--defacement)}
+.sonuc h2{font-size:clamp(2rem,5vw,3.25rem);letter-spacing:-.025em;margin-bottom:.5rem}
+.link{font:400 clamp(1.15rem,2.6vw,1.7rem)/1.7 Mono,monospace;overflow-wrap:anywhere;margin:2rem 0 1rem;color:#ffffffd9}
+.link strong{font-weight:700;background:#fff;color:var(--sonuc);padding:.1em .3em;border-radius:.2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sahip{margin:0}
+.detay{display:grid;grid-template-columns:1fr 1.5fr;gap:3rem 4rem;padding-block:3rem}
+dl.olas{margin:0;display:grid;grid-template-columns:auto 1fr auto;gap:.8rem 1rem;align-items:center}
+.olas dt,.olas dd{margin:0}.olas dd{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
+.iz{height:.9rem;background:var(--alan)}.iz i{display:block;height:100%;background:var(--sonuc)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.65rem .75rem .65rem 0;border-bottom:1px solid var(--cizgi);vertical-align:top}
+th{font-weight:650;color:var(--soluk);font-size:1rem}
+.sag{text-align:right}
+.art{color:var(--phishing);font-weight:700}.aza{color:var(--benign);font-weight:700}
+.alt{border-top:1px solid var(--cizgi);padding-block:1.5rem 3rem;margin-top:1rem}
+
+/* model sayfası */
+section.blok{padding-block:2rem}
+.kaydir{overflow-x:auto}
+tr.secili td{font-weight:750}
+figure{margin:1.5rem 0}figure img{width:100%;height:auto;display:block}
+.onem{display:grid;grid-template-columns:minmax(10rem,auto) 1fr auto;gap:.6rem 1rem;align-items:center}
+.onem .iz i{background:var(--murekkep)}
+@media(max-width:48rem){
+  .detay{grid-template-columns:1fr}
+  .cubuk{border-radius:1.25rem;flex-direction:column}
+  .cubuk input{width:100%;font-size:1.05rem}.cubuk button{border-radius:.9rem}
+  .onem{grid-template-columns:1fr auto}.onem .iz{grid-column:1/-1;grid-row:auto;order:0}
+}
+.detay>section{min-width:0}
+@media(max-width:30rem){.detay table{font-size:.95rem;overflow-wrap:anywhere}.detay th{font-size:.85rem;overflow-wrap:normal}.detay th,.detay td{padding-right:.4rem}}
